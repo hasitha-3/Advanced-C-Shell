@@ -1,4 +1,4 @@
-DESCRIPTION:
+#DESCRIPTION:  
 1.headers.h :- For all the required headers and defining all the required functions and structs.
 
 2.main.c :- For scanning the input,and prompting the user infinitely.
@@ -33,7 +33,7 @@ To exit just press ctrl + C.
 9.test direcory,project directory,.pp.c,sample.c,test.txt,test.c all these files are for checking if the code is working properly.
 
 
-ASSUMPTIONS:
+#ASSUMPTIONS:  
 
 1.Maximum of 256 processes at a time.
 2.maximum length of home,prev_direc,input_command,systemname is 4096
