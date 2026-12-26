@@ -1,18 +1,18 @@
 **DESCRIPTION:**  
 1. headers.h :- For all the required headers and defining all the required functions and structs.  
 2. main.c :- For scanning the input,and prompting the user infinitely.
-To exit just press ctrl + C.  
+ To exit just press ctrl + C.  
 3. prompt.c :- For prompting the user and hop  
 4. reveal.c :- For the reveal specification.
  for -a all files along with hidden files are printed.executable files in green, directories in blue  
  for -l file info is printed file/direcctory name is coloured according to blue for directories green for executable file,default for non executable files  
  At the starting total no of directories are printed  
 5. log.c :- for the log specification,stores all commands(valid/Invalid) to log except log functions.  
-6.input_output.c :-for the foreground and background processes.
+6. input_output.c :- for the foreground and background processes.
   if it is invalid command in the background process it prints the pid and prints invalid command exited normally with status 1.  
   if it is valid command in the background after execution is done process name with pid exit status is printed  
   if it is foreground command and the process takes more than 2 sec.  
-  suppose input is sleep 3;sleep 5  
+  suppose input is sleep 3; sleep 5  
   the next prompt is printed as:  
   <alamandahasitha@AlamandaHasitha:~/test [sleep 3 (3sec), sleep 5 (5sec)] (8s)>   
   i.e, if more than one process takes more than 2 seconds total time taken by all such processses is printed.  
