@@ -1,4 +1,4 @@
-**DESCRIPTION:**
+**DESCRIPTION:**  
 1.headers.h :- For all the required headers and defining all the required functions and structs.
 
 2.main.c :- For scanning the input,and prompting the user infinitely.
